@@ -2,8 +2,8 @@ name: Activiteiten bijwerken
 
 on:
   schedule:
-    - cron: "0 2 * * *"   # elke nacht 02:00 UTC = 03:00 of 04:00 Nederlandse tijd
-  workflow_dispatch:       # maakt de knop "Run workflow" beschikbaar voor een handmatige run
+    - cron: "0 2 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -19,12 +19,12 @@ jobs:
           python-version: "3.12"
       - name: Versa Welzijn inlezen
         continue-on-error: true
-      
+        run: python scrape_versa.py
       - name: Haven 5 inlezen
         continue-on-error: true
-       
+        run: python scrape_haven5.py
       - name: Samenvoegen
-      
+        run: python samenvoegen.py
       - name: Resultaat opslaan
         if: always()
         run: |
