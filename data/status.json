@@ -1,14 +1,14 @@
 {
- "bijgewerkt": "2026-12-16T12:14:59Z",
+ "bijgewerkt": "2026-12-17T08:12:52Z",
  "bronnen": {
   "Versa Welzijn": {
-   "aantal": 75,
-   "vorig": 0,
+   "aantal": 70,
+   "vorig": 75,
    "ok": true
   },
   "Haven 5": {
    "aantal": 29,
-   "vorig": 0,
+   "vorig": 29,
    "ok": true
   }
  },
