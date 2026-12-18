@@ -23,6 +23,9 @@ jobs:
       - name: Haven 5 inlezen
         continue-on-error: true
         run: python scrape_haven5.py
+      - name: Buurtgeluk inlezen
+        continue-on-error: true
+        run: python scrape_buurtgeluk.py
       - name: Samenvoegen
         run: python samenvoegen.py
       - name: Resultaat opslaan
