@@ -2,7 +2,7 @@
 """Leest de iCal-agenda van haven5.nl en schrijft haven5_activiteiten.json.
 Gebruik: python3 scrape_haven5.py          (leest de live agenda)
          python3 scrape_haven5.py bestand.ics   (leest een .ics-bestand van schijf, om te testen)"""
-import json, re, sys, html, time, datetime as dt, urllib.request
+import json, re, socket, sys, html, time, datetime as dt, urllib.request
 try: from zoneinfo import ZoneInfo
 except ImportError: ZoneInfo = None
 
@@ -11,10 +11,24 @@ UA = "BuurtzoekerDemo/0.1 (Buurten met Buren Huizen; contact: huizen@buurtenmetb
 DAGEN = ["maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag", "zondag"]
 
 
-def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read().decode("utf-8", "replace")
+def get(url, pogingen=4):
+    """Haalt een pagina op. Bij 'Network is unreachable' (bijvoorbeeld een server zonder IPv6) wordt het opnieuw geprobeerd,
+    afwisselend gewoon en alleen via IPv4, met een pauze ertussen."""
+    laatste = None
+    origineel = socket.getaddrinfo
+    for poging in range(pogingen):
+        if poging % 2 == 1:   # elke tweede poging alleen IPv4
+            socket.getaddrinfo = lambda host, port, family=0, type=0, proto=0, flags=0: origineel(host, port, socket.AF_INET, type, proto, flags)
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read().decode("utf-8", "replace")
+        except Exception as ex:
+            laatste = ex
+            time.sleep(5 * (poging + 1))
+        finally:
+            socket.getaddrinfo = origineel
+    raise laatste
 
 
 def feeds():
