@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21T08:27:18Z",
+ "bijgewerkt": "2026-12-21T09:03:37Z",
  "bronnen": {
   "Versa Welzijn": {
    "aantal": 66,
@@ -8,22 +8,20 @@
    "tijdelijk_niet_gevonden": 1
   },
   "Haven 5": {
-   "aantal": 28,
+   "aantal": 25,
    "vorig": 28,
-   "ok": false,
-   "tijdelijk_niet_gevonden": 0
+   "ok": true,
+   "tijdelijk_niet_gevonden": 1
   },
   "Buurtgeluk": {
    "aantal": 64,
    "vorig": 43,
    "ok": true,
    "tijdelijk_niet_gevonden": 0,
-   "dubbel_met_andere_bron": 21,
+   "dubbel_met_andere_bron": 20,
    "dagen_aangevuld": 4,
-   "nieuw": 43
+   "nieuw": 44
   }
  },
- "problemen": [
-  "Haven 5: 0 activiteiten tegenover 28 de vorige keer, oude gegevens behouden"
- ]
+ "problemen": []
 }
