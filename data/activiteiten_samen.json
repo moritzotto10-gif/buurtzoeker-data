@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-22T08:40:37Z",
+ "bijgewerkt": "2026-12-22T11:27:52Z",
  "activiteiten": [
   {
    "titel": "Biljartclub de Doorstoters",
@@ -2067,166 +2067,6 @@
    "id": "zondagsdiner"
   },
   {
-   "titel": "Wandelen met Haven 5",
-   "bron": "Haven 5",
-   "bron_url": "https://haven5.nl/event/wandelen-met-haven-5/2026-12-21/",
-   "locatie_naam": "Haven 5",
-   "adres": "Havenstraat 5, 1271 AB Huizen",
-   "dag": "maandag",
-   "tijd": "10:00-12:00",
-   "frequentie": "Losse data",
-   "datums": [
-    "2026-12-21",
-    "2026-12-28",
-    "2027-01-04",
-    "2027-02-01",
-    "2027-03-01",
-    "2027-03-08"
-   ],
-   "start": "2026-12-21",
-   "loopt_tot": "2027-03-08",
-   "prijs": "",
-   "leeftijd": "",
-   "beschrijving": "Wandelen met Haven 5 De week sportief en gezond beginnen? Wandel mee met Anneke en anderen. Zij lopen wekelijks tussen de 5 en 7 kilometer. Neem je fiets mee want de wandeling start elke week op een andere plek. Zo geniet je volop van de mooie omgeving. We verzamelen om 10.00 uur bij Haven 5. Na afloop drinken we koffie/thee. Kosten Er zijn geen kosten aan verbonden. Een vrijwillige bijdrage aan H",
-   "datum_tekst": "2026-12-21",
-   "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
-   "id": "wandelen-met-haven-5"
-  },
-  {
-   "titel": "Spelletjesochtend",
-   "bron": "Haven 5",
-   "bron_url": "https://haven5.nl/event/spelletjesochtend-3/2026-12-21/",
-   "locatie_naam": "Haven 5",
-   "adres": "Havenstraat 5, 1271 AB Huizen",
-   "dag": "maandag",
-   "tijd": "10:00-12:00",
-   "frequentie": "Losse data",
-   "datums": [
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-02-01",
-    "2027-02-02",
-    "2027-02-03",
-    "2027-02-04",
-    "2027-02-05",
-    "2027-03-01",
-    "2027-03-02",
-    "2027-03-03",
-    "2027-03-04",
-    "2027-03-05"
-   ],
-   "start": "2026-12-21",
-   "loopt_tot": "2027-03-05",
-   "prijs": "",
-   "leeftijd": "",
-   "beschrijving": "Spelletjesochtend Houd je van samen een spelletje spelen? Maandag- tot en met vrijdagochtend ben je harte welkom. Er zijn meerdere spelletjes aanwezig en gezamenlijk wordt er een spel gekozen. Alhoewel Rummikub en Triominos populair zijn 😊 Kosten Koffie € 1,50 en thee € 1,00.",
-   "datum_tekst": "2026-12-21",
-   "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
-   "id": "spelletjesochtend-3",
-   "ook_op": [
-    {
-     "bron": "Buurtgeluk",
-     "bron_url": "https://huizen.buurtgeluk.nl/activiteit/spelletjesochtend"
-    },
-    {
-     "bron": "Buurtgeluk",
-     "bron_url": "https://huizen.buurtgeluk.nl/activiteit/spelletjesochtend"
-    }
-   ]
-  },
-  {
-   "titel": "Haven 5 Inloop",
-   "bron": "Haven 5",
-   "bron_url": "https://haven5.nl/event/inloop-2/2026-12-21/",
-   "locatie_naam": "Haven 5",
-   "adres": "Havenstraat 5, 1271 AB Huizen",
-   "dag": "maandag",
-   "tijd": "10:00-14:00",
-   "frequentie": "Losse data",
-   "datums": [
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-02-01",
-    "2027-02-02",
-    "2027-02-03",
-    "2027-02-04",
-    "2027-02-05",
-    "2027-03-01",
-    "2027-03-02",
-    "2027-03-03",
-    "2027-03-04",
-    "2027-03-05"
-   ],
-   "start": "2026-12-21",
-   "loopt_tot": "2027-03-05",
-   "prijs": "",
-   "leeftijd": "",
-   "beschrijving": "Je bent welkom! Van maandag tot en met vrijdag tussen tien en twee kun je altijd zo binnenlopen voor koffie/thee, een praatje, een spelletje etc. Voor de activiteiten die op deze dagen worden georganiseerd is het vaak wel nodig om je aan te melden. Je kunt dat checken in de Agenda. Kosten Er zijn geen kosten aan verbonden. Een vrijwillige bijdrage aan HAVEN 5 is welkom. Koffie is €1,50 en thee is ",
-   "datum_tekst": "2026-12-21",
-   "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
-   "id": "inloop-2",
-   "ook_op": [
-    {
-     "bron": "Buurtgeluk",
-     "bron_url": "https://huizen.buurtgeluk.nl/activiteit/haven-5-inloop"
-    },
-    {
-     "bron": "Buurtgeluk",
-     "bron_url": "https://huizen.buurtgeluk.nl/activiteit/haven-5-inloop"
-    }
-   ]
-  },
-  {
-   "titel": "Huiz&Gezond bijeenkomsten",
-   "bron": "Haven 5",
-   "bron_url": "https://haven5.nl/event/huizengezond/2026-12-21/",
-   "locatie_naam": "Haven 5",
-   "adres": "Havenstraat 5, 1271 AB Huizen",
-   "dag": "maandag",
-   "tijd": "20:00-22:00",
-   "frequentie": "Losse data",
-   "datums": [
-    "2026-12-21",
-    "2026-12-28",
-    "2027-01-04",
-    "2027-02-01",
-    "2027-03-01"
-   ],
-   "start": "2026-12-21",
-   "loopt_tot": "2027-03-01",
-   "prijs": "",
-   "leeftijd": "",
-   "beschrijving": "Wekelijkse bijeenkomsten HuizEnGezond Het doel van HuizEnGezond is samen bouwen aan een betere en gezondere toekomst met elkaar. Het is de plek voor wie bewust wil leven. We organiseren workshops, lezingen en gesprekken op maandagavond van 20.00 tot 22.00 uur. Kijk voor het thema van de bijeenkomst op de website: www.huizengezond.nl Kosten Er zijn geen kosten aan verbonden, een vrijwillige bijdrag",
-   "datum_tekst": "2026-12-21",
-   "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
-   "id": "huizengezond"
-  },
-  {
    "titel": "Taalcafé",
    "bron": "Haven 5",
    "bron_url": "https://haven5.nl/event/taalcafe/2026-12-22/",
@@ -2249,9 +2089,58 @@
    "beschrijving": "Taalcafé Wil je (meer) Nederlands leren spreken? Dat kan op dinsdag bij het Taalcafé. Ab en Wiebe helpen je op weg met oefeningen en vooral veel praten. Het is niet alleen leerzaam maar ook leuk. Kosten Er zijn geen kosten aan verbonden. Een vrijwillige bijdrage aan HAVEN 5 is welkom. Koffie is €1,50 en thee is €1,00. Aanmelden Via info@haven5.nl",
    "datum_tekst": "2026-12-22",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "taalcafe"
+  },
+  {
+   "titel": "Spelletjesochtend",
+   "bron": "Haven 5",
+   "bron_url": "https://haven5.nl/event/spelletjesochtend-3/2026-12-22/",
+   "locatie_naam": "Haven 5",
+   "adres": "Havenstraat 5, 1271 AB Huizen",
+   "dag": "dinsdag",
+   "tijd": "10:00-12:00",
+   "frequentie": "Losse data",
+   "datums": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-02-01",
+    "2027-02-02",
+    "2027-02-03",
+    "2027-02-04",
+    "2027-02-05",
+    "2027-03-01",
+    "2027-03-02",
+    "2027-03-03",
+    "2027-03-04",
+    "2027-03-05"
+   ],
+   "start": "2026-12-22",
+   "loopt_tot": "2027-03-05",
+   "prijs": "",
+   "leeftijd": "",
+   "beschrijving": "Spelletjesochtend Houd je van samen een spelletje spelen? Maandag- tot en met vrijdagochtend ben je harte welkom. Er zijn meerdere spelletjes aanwezig en gezamenlijk wordt er een spel gekozen. Alhoewel Rummikub en Triominos populair zijn 😊 Kosten Koffie € 1,50 en thee € 1,00.",
+   "datum_tekst": "2026-12-22",
+   "categorie": "",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
+   "id": "spelletjesochtend-3",
+   "ook_op": [
+    {
+     "bron": "Buurtgeluk",
+     "bron_url": "https://huizen.buurtgeluk.nl/activiteit/spelletjesochtend"
+    }
+   ]
   },
   {
    "titel": "Handmassage - diverse dagen en tijden, alleen op afspraak!",
@@ -2276,9 +2165,56 @@
    "beschrijving": "Een moment van rust en ontspanning. Laat je verwennen met een heerlijke handmassage door een professionele masseur. Momenteel alleen op afspraak! Dat kan dan in Haven 5, bij jou thuis of ergens anders. Je kunt je hiervoor aanmelden via info@haven5.nl. Kosten Er zijn geen kosten aan verbonden. Een vrijwillige donatie aan Haven 5 is altijd welkom. Aanmelden Om een afspraak te maken kun je een mailtj",
    "datum_tekst": "2026-12-22",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "handmassage-2-3"
+  },
+  {
+   "titel": "Haven 5 Inloop",
+   "bron": "Haven 5",
+   "bron_url": "https://haven5.nl/event/inloop-2/2026-12-22/",
+   "locatie_naam": "Haven 5",
+   "adres": "Havenstraat 5, 1271 AB Huizen",
+   "dag": "dinsdag",
+   "tijd": "10:00-14:00",
+   "frequentie": "Losse data",
+   "datums": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-02-01",
+    "2027-02-02",
+    "2027-02-03",
+    "2027-02-04",
+    "2027-02-05",
+    "2027-03-01",
+    "2027-03-02",
+    "2027-03-03",
+    "2027-03-04",
+    "2027-03-05"
+   ],
+   "start": "2026-12-22",
+   "loopt_tot": "2027-03-05",
+   "prijs": "",
+   "leeftijd": "",
+   "beschrijving": "Je bent welkom! Van maandag tot en met vrijdag tussen tien en twee kun je altijd zo binnenlopen voor koffie/thee, een praatje, een spelletje etc. Voor de activiteiten die op deze dagen worden georganiseerd is het vaak wel nodig om je aan te melden. Je kunt dat checken in de Agenda. Kosten Er zijn geen kosten aan verbonden. Een vrijwillige bijdrage aan HAVEN 5 is welkom. Koffie is €1,50 en thee is ",
+   "datum_tekst": "2026-12-22",
+   "categorie": "",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
+   "id": "inloop-2",
+   "ook_op": [
+    {
+     "bron": "Buurtgeluk",
+     "bron_url": "https://huizen.buurtgeluk.nl/activiteit/haven-5-inloop"
+    }
+   ]
   },
   {
    "titel": "Tarot….een kaart voor vandaag",
@@ -2303,8 +2239,8 @@
    "beschrijving": "Heb je zin om een kaart te trekken? Misschien heb je wel eens van Tarot gehoord, misschien ook wel helemaal niet. Daarom wil ik geïnteresseerde bezoekers in Haven 5 graag op een eenvoudige manier kennis laten maken met Tarot. Je trekt zelf een kaart uit de 78 kaarten die je aangeboden worden. Dit wordt een Tarot dagkaart genoemd. Iedere kaart heeft een eigen betekenis en kan iets vertellen over ee",
    "datum_tekst": "2026-12-22",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "tarot-een-kaart-voor-vandaag"
   },
   {
@@ -2319,6 +2255,7 @@
    "datums": [
     "2026-12-22",
     "2026-12-24",
+    "2026-12-29",
     "2027-01-05",
     "2027-01-07",
     "2027-02-02",
@@ -2333,14 +2270,10 @@
    "beschrijving": "Reiki behandeling Jos van Huisstede biedt Reiki aan in HAVEN 5. Zij beschrijft het als volgt: diegene die Reiki wil ontvangen zit in de Tuinkamer op een gemakkelijke, lage stoel en ik zit op een wat hogere stoel zodat ik mijn handen op je hoofd of schouders kan leggen. Hierdoor kan ik universele energie via mijn handen doorgeven. Als het nodig is, kan dat ook op je voeten of knieën. Wil je eens Re",
    "datum_tekst": "2026-12-22",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "reiki-2-3",
    "ook_op": [
-    {
-     "bron": "Buurtgeluk",
-     "bron_url": "https://huizen.buurtgeluk.nl/activiteit/reiki-behandeling"
-    },
     {
      "bron": "Buurtgeluk",
      "bron_url": "https://huizen.buurtgeluk.nl/activiteit/reiki-behandeling"
@@ -2358,6 +2291,7 @@
    "frequentie": "Losse data",
    "datums": [
     "2026-12-22",
+    "2026-12-29",
     "2027-02-02",
     "2027-03-02"
    ],
@@ -2368,14 +2302,10 @@
    "beschrijving": "Verrassingslunch Op dinsdag bereiden we bij HAVEN 5 een lekkere en gezellige verrassingslunch! Het kan soep met brood worden, een salade of…… dat is de verrassing 🙂 Kosten De bijdrage voor de lunch is 2 euro. Koffie is €1,50 en thee is €1,00. Een vrijwillige bijdrage aan HAVEN 5 is welkom. Aanmelden Aanmelden is niet nodig. Je bent om 12.00 uur van harte welkom om aan te schuiven!",
    "datum_tekst": "2026-12-22",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "verrassingslunch-3-3",
    "ook_op": [
-    {
-     "bron": "Buurtgeluk",
-     "bron_url": "https://huizen.buurtgeluk.nl/activiteit/verrassingslunch"
-    },
     {
      "bron": "Buurtgeluk",
      "bron_url": "https://huizen.buurtgeluk.nl/activiteit/verrassingslunch"
@@ -2404,14 +2334,10 @@
    "beschrijving": "Digitaal Tekenen op je iPad Wist je dat jij ook mooie dingen kunt maken op de iPad? Ontdek de kunstenaar in jezelf. Met de app Procreate en je eigen iPad en Apple Pencil kun je digitaal tekenen, schilderen, collages maken, en nog veel meer. Of je nu wilt schetsen, kleuren, tekenen, schilderen of knippen-en-plakken (met je eigen foto’s of andere plaatjes) — alles is mogelijk, en je ziet al doende j",
    "datum_tekst": "2026-12-23",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "digitaaltekenen",
    "ook_op": [
-    {
-     "bron": "Buurtgeluk",
-     "bron_url": "https://huizen.buurtgeluk.nl/activiteit/digitaal-tekenen"
-    },
     {
      "bron": "Buurtgeluk",
      "bron_url": "https://huizen.buurtgeluk.nl/activiteit/digitaal-tekenen"
@@ -2440,14 +2366,10 @@
    "beschrijving": "Haken en praten Hou je van haken of breien? Kom dan donderdagochtend met je eigen projectje naar HAVEN 5. Voor de gezelligheid en om van elkaar te leren. Er is (meestal) een ervaren haakster die je verder kan helpen met vragen. Kosten Er zijn geen kosten aan verbonden. Een vrijwillige bijdrage aan HAVEN 5 is welkom. Koffie is €1,50 en thee is €1,00. Aanmelden Aanmelden is niet nodig, stap gerust b",
    "datum_tekst": "2026-12-24",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "haken",
    "ook_op": [
-    {
-     "bron": "Buurtgeluk",
-     "bron_url": "https://huizen.buurtgeluk.nl/activiteit/haken-en-praten"
-    },
     {
      "bron": "Buurtgeluk",
      "bron_url": "https://huizen.buurtgeluk.nl/activiteit/haken-en-praten"
@@ -2476,8 +2398,8 @@
    "beschrijving": "Schaken bij Haven 5 Wil jij op een leuke manier je hersenen gebruiken en trainen? Kom dan naar de schaakochtend in Haven 5. Schaakbord en -stukken zijn aanwezig. Kosten Er zijn geen kosten aan verbonden. Een vrijwillige bijdrage aan HAVEN 5 is welkom. Koffie is €1,50 en thee is €1,00. Aanmelden Via info@haven5.nl",
    "datum_tekst": "2026-12-24",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "schaken-bij-haven-5-3"
   },
   {
@@ -2502,9 +2424,91 @@
    "beschrijving": "Zetje bij je loopbaan nodig? Ben je op zoek naar werk, maar vind je het lastig om een goed cv te maken, of vind je het moeilijk om een goed sollicitatiegesprek te voeren? Of ben je wellicht op zoek naar ander werk en heb je niet heel scherp wat je talenten precies zijn of waar je echt warm voor loopt? Graag wil ik je hierbij helpen. Naast dat ik vanuit mijn werk hier veel ervaring mee heb, vind ik",
    "datum_tekst": "2026-12-24",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "zetje-bij-je-loopbaan-nodig-andere-dagen-op-afspraak"
+  },
+  {
+   "titel": "Wandelen met Haven 5",
+   "bron": "Haven 5",
+   "bron_url": "https://haven5.nl/event/wandelen-met-haven-5/2026-12-28/",
+   "locatie_naam": "Haven 5",
+   "adres": "Havenstraat 5, 1271 AB Huizen",
+   "dag": "maandag",
+   "tijd": "10:00-12:00",
+   "frequentie": "Losse data",
+   "datums": [
+    "2026-12-28",
+    "2027-01-04",
+    "2027-02-01",
+    "2027-03-01",
+    "2027-03-08"
+   ],
+   "start": "2026-12-28",
+   "loopt_tot": "2027-03-08",
+   "prijs": "",
+   "leeftijd": "",
+   "beschrijving": "Wandelen met Haven 5 De week sportief en gezond beginnen? Wandel mee met Anneke en anderen. Zij lopen wekelijks tussen de 5 en 7 kilometer. Neem je fiets mee want de wandeling start elke week op een andere plek. Zo geniet je volop van de mooie omgeving. We verzamelen om 10.00 uur bij Haven 5. Na afloop drinken we koffie/thee. Kosten Er zijn geen kosten aan verbonden. Een vrijwillige bijdrage aan H",
+   "datum_tekst": "2026-12-28",
+   "categorie": "",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
+   "id": "wandelen-met-haven-5"
+  },
+  {
+   "titel": "Huiz&Gezond bijeenkomsten",
+   "bron": "Haven 5",
+   "bron_url": "https://haven5.nl/event/huizengezond/2026-12-28/",
+   "locatie_naam": "Haven 5",
+   "adres": "Havenstraat 5, 1271 AB Huizen",
+   "dag": "maandag",
+   "tijd": "20:00-22:00",
+   "frequentie": "Losse data",
+   "datums": [
+    "2026-12-28",
+    "2027-01-04",
+    "2027-02-01",
+    "2027-03-01"
+   ],
+   "start": "2026-12-28",
+   "loopt_tot": "2027-03-01",
+   "prijs": "",
+   "leeftijd": "",
+   "beschrijving": "Wekelijkse bijeenkomsten HuizEnGezond Het doel van HuizEnGezond is samen bouwen aan een betere en gezondere toekomst met elkaar. Het is de plek voor wie bewust wil leven. We organiseren workshops, lezingen en gesprekken op maandagavond van 20.00 tot 22.00 uur. Kijk voor het thema van de bijeenkomst op de website: www.huizengezond.nl Kosten Er zijn geen kosten aan verbonden, een vrijwillige bijdrag",
+   "datum_tekst": "2026-12-28",
+   "categorie": "",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
+   "id": "huizengezond"
+  },
+  {
+   "titel": "Autisme Café",
+   "bron": "Haven 5",
+   "bron_url": "https://haven5.nl/event/autisme-cafe/2026-12-29/",
+   "locatie_naam": "Haven 5",
+   "adres": "Havenstraat 5, 1271 AB Huizen",
+   "dag": "dinsdag",
+   "tijd": "19:15-21:00",
+   "frequentie": "Losse data",
+   "datums": [
+    "2026-12-29"
+   ],
+   "start": "2026-12-29",
+   "loopt_tot": "2026-12-29",
+   "prijs": "",
+   "leeftijd": "",
+   "beschrijving": "Autisme Café Het Autisme Café is een kleinschalige inloop gelegenheid voor gesprek met gelijkgestemden met de diagnose (of het vermoeden van) ASS, die woonachtig zijn in de gemeente Huizen. Een gezellige gelegenheid waar je kunt kletsen, ideeën opperen, een diepgaand gesprek voeren en nog meer waar je behoefte aan hebt. Gezellig samen zijn. Koffie, thee en koele drankjes staan voor je klaar. Het A",
+   "datum_tekst": "2026-12-29",
+   "categorie": "",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
+   "id": "autisme-cafe",
+   "ook_op": [
+    {
+     "bron": "Buurtgeluk",
+     "bron_url": "https://huizen.buurtgeluk.nl/activiteit/autisme-cafe"
+    }
+   ]
   },
   {
    "titel": "Dungeons & Dragons (DnD)",
@@ -2527,8 +2531,8 @@
    "beschrijving": "DnD Huizen zoekt avonturiers Geen eerdere ervaring nodig! De Dungeons & Dragons groep in Huizen zoekt jou om mee te spelen. Als je graag wilt meedoen maar niet regelmatig kan, dan is dat geen probleem. We spelen iedere eerste zondag van de maand. Er is een middag- en een avondgroep. Dungeons & Dragons (DnD) is een spel waarbij je een fantasie personage speelt waarmee je in een groep op avontuur ga",
    "datum_tekst": "2027-01-03",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "dungeons-dragons-dnd-2"
   },
   {
@@ -2555,14 +2559,10 @@
    "beschrijving": "Lichaam en geest in balans Heb je last van lichamelijke of psychische klachten? Bart biedt op maandagochtend en woensdag rond de middag een sessies van 1,5 á 2 uur aan waarin hij een combinatie van lichaamswerk, ademhalingsoefeningen, meditatie en/of magnetiseren inzet om je klachten te verminderen. Het meeste effect bereik je met een serie van 4 bijeenkomsten. Bart heeft ongeveer 40 jaar praktijk",
    "datum_tekst": "2027-01-04",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "lichaam-geest-3-2",
    "ook_op": [
-    {
-     "bron": "Buurtgeluk",
-     "bron_url": "https://huizen.buurtgeluk.nl/activiteit/lichaam-en-geest-in-balans"
-    },
     {
      "bron": "Buurtgeluk",
      "bron_url": "https://huizen.buurtgeluk.nl/activiteit/lichaam-en-geest-in-balans"
@@ -2590,8 +2590,8 @@
    "beschrijving": "Ombudsteam Ben je op zoek naar hulp? Heb je een vraag over zorg? Een probleem met de gemeente? Het ombudsteam helpt bij individuele problemen. Wij helpen je verder of onderzoeken wat er mis ging en pakken dit samen met je aan. We proberen de juiste functionaris van een organisatie of een instelling op te zoeken. Veel ombudswerk is verwijzen, en controleren of een kwestie ook daadwerkelijk wordt op",
    "datum_tekst": "2027-01-05",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "ombudsteam-2"
   },
   {
@@ -2613,8 +2613,8 @@
    "beschrijving": "Schuif aan bij onze verrassingslunch! Op dinsdag bereiden we bij HAVEN 5 een lekkere en gezellige verrassingslunch! Het kan soep met brood worden, een maaltijdsalade, een ovenschotel of…… dat is de verrassing 🙂 Wat we wel vast verklappen is dat het op de eerste dinsdag van de maand een Syrische lunch is. Met veel liefde gemaakt door onze Syrische gastvrouwen. Kosten De bijdrage voor de gewone verr",
    "datum_tekst": "2027-01-05",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "verrassingslunch-2"
   },
   {
@@ -2636,8 +2636,8 @@
    "beschrijving": "Authenticiteit, wat betekent het om trouw te zijn aan jezelf in relaties, werk en keuzes? Elke 6 á 8 weken organiseren we een thema-bijeenkomst die uitnodigt om op een humanistische manier met elkaar in gesprek te gaan. Om de beurt verzorgen we het thema en de voorbereiding. Een artikel, boek, uitzending of vraag is vaak de basis voor de bijeenkomst. Heb je vragen of wil je deelnemen? Mail naar in",
    "datum_tekst": "2027-01-05",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "humanisme-2"
   },
   {
@@ -2659,8 +2659,8 @@
    "beschrijving": "“Proosten” op 2027 Ha leuke mensen, 2027 willen we graag met elkaar feestelijk starten. Op dinsdag 5 januari zijn jullie tussen 15.00 en 17.00 uur van harte welkom voor een Nieuwjaars”borrel”. Dan staat de warme chocolademelk met slagroom met iets lekkers erbij voor je klaar. Koffie/thee is er natuurlijk ook. Laten we samen “proosten” op een jaar vol leuke, creatieve en verbindende ontmoetingen en",
    "datum_tekst": "2027-01-05",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "2027"
   },
   {
@@ -2682,8 +2682,8 @@
    "beschrijving": "Zelfbewustzijn en Collectief bewustzijn Sinds twee jaar bestuderen wij met elkaar de boekenreeks Gesprekken met God van Neale Donald Walsch. (Het woord God heeft in deze boeken niet de traditionele religieuze betekenis, maar nodigt ons juist uit oude voorstellingen over God los te laten.) De kracht van de boekenreeks ligt in de grote verscheidenheid aan onderwerpen die met elkaar worden verbonden.",
    "datum_tekst": "2027-01-06",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "studiegroep-zelfbewustzijn-ochtend-2"
   },
   {
@@ -2707,8 +2707,8 @@
    "beschrijving": "Clothing Loop Café. Kom kennismaken met The Clothing Loop (www.clothingloop.org). Het initiatief waarmee je gemakkelijk kleding kan ruilen met anderen in je buurt. Je kan ook direct meedoen met kleding sorteren, repareren, ontpluizen. Of ben je creatief? Dan is het upcyclen van kleding misschien leuk voor je? We doen dit ook regelmatig in het Clothing Loop Café. Kosten Er zijn geen kosten aan verb",
    "datum_tekst": "2027-01-08",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "clothing-loop"
   },
   {
@@ -2731,8 +2731,8 @@
    "beschrijving": "‘Dag lieverds, ik ga nu slapen’ Elke maandagochtend van 11:00 tot 11:30 uur leest Ester voor uit het boek van Peter Brusse ‘Dag lieverds, ik ga nu slapen’. Met deze woorden, ‘Dag lieverds, ik ga nu slapen’, nam Wiesje afscheid. Ze had de strijd tegen ALS verloren. Haar man, Peter Brusse, schreef er een boek over en gaf het in eigen beheer uit. Voorlezen kan geborgenheid en verbinding scheppen, her",
    "datum_tekst": "2027-02-01",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "dag-lieverds"
   },
   {
@@ -2754,8 +2754,8 @@
    "beschrijving": "Zelfbewustzijn en Collectief bewustzijn Sinds twee jaar bestuderen wij met elkaar de boekenreeks Gesprekken met God van Neale Donald Walsch. (Het woord God heeft in deze boeken niet de traditionele religieuze betekenis, maar nodigt ons juist uit oude voorstellingen over God los te laten.) De kracht van de boekenreeks ligt in de grote verscheidenheid aan onderwerpen die met elkaar worden verbonden.",
    "datum_tekst": "2027-02-03",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "studiegroep-zelfbewustzijn-en-collectief-bewustzijn-ochtendgroep-2"
   },
   {
@@ -2778,8 +2778,8 @@
    "beschrijving": "Jeugdschaken Vrijdagavond zijn jongeren van 12 jaar en ouder welkom om te komen schaken. We werken in kleine groep onder begeleiding van een ervaren schaaktrainer. Gedifferentieerde opdrachten volgens jouw speelsterkte en een informele en gezellige sfeer waar gewoon lekker geschaakt wordt. Kosten en aanmelden Meer informatie vind je op https://www.gooiseschaakvereniging.nl/jeugdschaak/",
    "datum_tekst": "2027-02-05",
    "categorie": "",
-   "laatst_gecontroleerd": "2026-12-21",
-   "laatst_gezien": "2026-12-21",
+   "laatst_gecontroleerd": "2026-12-22",
+   "laatst_gezien": "2026-12-22",
    "id": "jeugdschaken-gooise-schaakvereniging-2"
   },
   {
@@ -2831,30 +2831,6 @@
    "laatst_gecontroleerd": "2026-12-22",
    "laatst_gezien": "2026-12-22",
    "id": "alleen-samen-aan-de-slag"
-  },
-  {
-   "titel": "Autisme Café",
-   "bron": "Buurtgeluk",
-   "bron_url": "https://huizen.buurtgeluk.nl/activiteit/autisme-cafe",
-   "locatie_naam": "Haven 5",
-   "adres": "Havenstraat 5a, 1271 AB Huizen",
-   "dag": "dinsdag",
-   "tijd": "19:15-21:00",
-   "frequentie": "maandelijks",
-   "datums": [
-    "2026-12-29",
-    "2027-01-26"
-   ],
-   "start": "2026-12-29",
-   "loopt_tot": "2027-01-26",
-   "prijs": "Gratis",
-   "leeftijd": "Volwassenen",
-   "beschrijving": "Het Autisme Café is een kleinschalige inloop gelegenheid voor gesprek met gelijkgestemden met de diagnose (of het vermoeden van) ASS, die woonachtig zijn i...",
-   "datum_tekst": "Maandelijks, laatste dinsdag",
-   "categorie": "Ontmoeten, (Bijna) Gratis, Vrije Inloop",
-   "laatst_gecontroleerd": "2026-12-22",
-   "laatst_gezien": "2026-12-22",
-   "id": "autisme-cafe"
   },
   {
    "titel": "Belbus Huizen",
