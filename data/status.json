@@ -1,12 +1,12 @@
 {
- "bijgewerkt": "2026-12-25T08:41:53Z",
+ "bijgewerkt": "2026-12-26T08:16:06Z",
  "bronnen": {
   "Versa Welzijn": {
-   "aantal": 66,
+   "aantal": 64,
    "vorig": 66,
    "ok": true,
    "mislukt_achtereen": 0,
-   "tijdelijk_niet_gevonden": 2
+   "tijdelijk_niet_gevonden": 1
   },
   "Haven 5": {
    "aantal": 26,
