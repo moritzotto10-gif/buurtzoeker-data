@@ -1,29 +1,29 @@
 {
- "bijgewerkt": "2026-12-29T09:16:52Z",
+ "bijgewerkt": "2026-12-30T09:07:25Z",
  "bronnen": {
   "Versa Welzijn": {
    "aantal": 63,
-   "vorig": 64,
+   "vorig": 63,
    "ok": true,
    "mislukt_achtereen": 0,
-   "tijdelijk_niet_gevonden": 3
+   "tijdelijk_niet_gevonden": 5
   },
   "Haven 5": {
    "aantal": 26,
    "vorig": 26,
    "ok": true,
    "mislukt_achtereen": 0,
-   "tijdelijk_niet_gevonden": 0
+   "tijdelijk_niet_gevonden": 1
   },
   "Buurtgeluk": {
    "aantal": 65,
-   "vorig": 43,
+   "vorig": 44,
    "ok": true,
    "mislukt_achtereen": 0,
    "tijdelijk_niet_gevonden": 0,
-   "dubbel_met_andere_bron": 21,
+   "dubbel_met_andere_bron": 20,
    "dagen_aangevuld": 4,
-   "nieuw": 44
+   "nieuw": 45
   }
  },
  "problemen": [],
