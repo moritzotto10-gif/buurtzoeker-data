@@ -1,15 +1,15 @@
 {
- "bijgewerkt": "2026-12-31T09:09:10Z",
+ "bijgewerkt": "2027-01-01T09:14:05Z",
  "bronnen": {
   "Versa Welzijn": {
    "aantal": 62,
-   "vorig": 63,
-   "ok": true,
-   "mislukt_achtereen": 0,
-   "tijdelijk_niet_gevonden": 5
+   "vorig": 62,
+   "ok": false,
+   "mislukt_achtereen": 1,
+   "tijdelijk_niet_gevonden": 0
   },
   "Haven 5": {
-   "aantal": 26,
+   "aantal": 25,
    "vorig": 26,
    "ok": true,
    "mislukt_achtereen": 0,
@@ -22,10 +22,12 @@
    "mislukt_achtereen": 0,
    "tijdelijk_niet_gevonden": 2,
    "dubbel_met_andere_bron": 20,
-   "dagen_aangevuld": 4,
+   "dagen_aangevuld": 0,
    "nieuw": 45
   }
  },
  "problemen": [],
- "waarschuwingen": []
+ "waarschuwingen": [
+  "Versa Welzijn: 20 activiteiten tegenover 62 de vorige keer, oude gegevens behouden (1e nacht op rij)"
+ ]
 }
